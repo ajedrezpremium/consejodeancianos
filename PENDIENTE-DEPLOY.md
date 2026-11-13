@@ -3,6 +3,15 @@
 Netlify bloqueó los despliegues el 20/10/2026 por agotamiento de crédito de la cuenta
 ("Account credit usage exceeded"). El sitio publicado sigue funcionando; solo faltan publicar:
 
+## Estado 13/11/2026
+- **Vercel es ahora el despliegue de producción**: `vercel deploy --prod --yes` funciona
+  (proyecto `consejodeancianos`, URL https://consejodeancianos.vercel.app, 38 publicaciones en línea).
+- **Ingesta 13/11/2026** — la web pasa de 32 a **38 publicaciones** (del #4975 al #5023):
+  posts #5018–#5023 (correos del 07/11 al 12/11) leídos del Gmail de xadrezgalegoxg.
+  El correo personal del 06/11 22:52 ("Amigo Roberto...") no es publicación y no se ingesta.
+- Netlify sigue bloqueado por crédito; sus deploys siguen pendientes.
+- Contadores "Archivo Completo (N Artículos)" y "Todas (N)" ya los sincroniza `ingestar-correos.mjs`.
+
 ## Qué falta publicar (ya escrito en local)
 1. `legal.html` — Aviso Legal + Términos de uso, Política de Privacidad, Política de Cookies.
 2. `index.html` — enlaces legales en el footer + aviso de cookies (barra inferior con Aceptar / Solo lo necesario).

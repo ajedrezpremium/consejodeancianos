@@ -1,6 +1,6 @@
 INFORME DE VALIDACIÓN — CONSEJO MEDIANOS ANCIANOS
-Fecha: 2026-11-06
-Publicaciones: 32 (del #4975 al #5017)
+Fecha: 2026-11-13
+Publicaciones: 38 (del #4975 al #5023)
 Orden descendente correcto: SÍ
 
 ERRORES (0):
@@ -14,5 +14,5 @@ HUECOS DE NUMERACIÓN (3):
   - 4985→4989 (faltan 3)
   - 4998→5006 (faltan 7)
 
-Categorías usadas: Sociedad y Democracia, Salud e Higiene, Movilidad, Defensa, Vivienda
+Categorías usadas: Vivienda, Sociedad y Democracia, Salud e Higiene, Defensa, Movilidad
 Resultado: VALIDACIÓN OK

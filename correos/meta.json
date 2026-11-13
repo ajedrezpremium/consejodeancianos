@@ -46,5 +46,41 @@
         "excerpt": "Informa de la incapacidad de abrir su cuenta Hotmail y se reafirma en la necesidad de cambiar el modo de operación del correo.",
         "category": "Sociedad y Democracia",
         "icon": "fa-paper-plane"
+    },
+    "5018": {
+        "title": "#5018 IGLÚ - Refugios apilables para catástrofes",
+        "excerpt": "El iglú de fibra de vidrio como uso civil: diez por camión, seis usuarios por unidad, apilables y con servicio sanitario y agua.",
+        "category": "Defensa",
+        "icon": "fa-igloo"
+    },
+    "5019": {
+        "title": "#5019 INCENDIOS - Digestor forestal para repoblar",
+        "excerpt": "Recupera su idea de 2013 del digestor forestal: astilladora y digestor en el propio terreno para repoblar áreas incendiadas.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-fire"
+    },
+    "5020": {
+        "title": "#5020 POLÍTICA - Once preguntas sobre los partidos",
+        "excerpt": "Once preguntas de reflexión: partidos, voto, Constitución, vocación y la profesión previa del político.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-circle-question"
+    },
+    "5021": {
+        "title": "#5021 NECESIDADES - Subtítulos que devuelven a la vida",
+        "excerpt": "Las necesidades del anciano son menores pero más perentorias: la sordera ante la tele sin subtítulos y su Hotmail de siempre.",
+        "category": "Salud e Higiene",
+        "icon": "fa-ear-listen"
+    },
+    "5022": {
+        "title": "#5022 HUELGA - La razón frente a la violencia",
+        "excerpt": "La Huelga General pierde su esencia con violencia: denuncia cívica y piquetes informativos fuera de lugar en el siglo XXI.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-bullhorn"
+    },
+    "5023": {
+        "title": "#5023 CONGRESO - La Vivienda aprobada por un voto",
+        "excerpt": "Sigue el Congreso en directo con subtítulos: la Norma de la Vivienda se aprueba por un solo voto de diferencia.",
+        "category": "Vivienda",
+        "icon": "fa-landmark"
     }
 }

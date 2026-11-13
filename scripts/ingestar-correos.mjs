@@ -169,7 +169,9 @@ for (const htmlPath of htmlPaths) {
         .replace(/(disposición las )(\d+)( reflexiones)/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`)
         .replace(/(Pregúntale sobre las )(\d+)( reflexiones)/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`)
         .replace(/(CON LAS )(\d+)( PUBLICACIONES COMPLETAS)/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`)
-        .replace(/(Reflexiones \()(\d+)(\))/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`);
+        .replace(/(Reflexiones \()(\d+)(\))/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`)
+        .replace(/(Archivo Completo \()(\d+)( Artículos)/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`)
+        .replace(/(Todas \()(\d+)(\))/g, (mm, a, _n, b) => `${a}${totalFinal}${b}`);
 
     fs.writeFileSync(htmlPath, html, 'utf8');
     console.log(`${path.basename(htmlPath)}: +${faltantes.length} posts embebidos (${totalFinal} en total)`);

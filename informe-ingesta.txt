@@ -1,6 +1,6 @@
 INFORME DE VALIDACIÓN — CONSEJO MEDIANOS ANCIANOS
 Fecha: 2026-12-22
-Publicaciones: 55 (del #4975 al #5040)
+Publicaciones: 57 (del #142 al #5040)
 Orden descendente correcto: SÍ
 
 ERRORES (0):
@@ -9,7 +9,9 @@ ERRORES (0):
 AVISOS (0):
   (ninguno)
 
-HUECOS DE NUMERACIÓN (3):
+HUECOS DE NUMERACIÓN (5):
+  - 142→4258 (faltan 4115)
+  - 4258→4975 (faltan 716)
   - 4978→4980 (faltan 1)
   - 4985→4989 (faltan 3)
   - 4998→5006 (faltan 7)

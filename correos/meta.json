@@ -184,5 +184,17 @@
         "excerpt": "Del cambio de la peseta al euro digital: advierte de los límites de tenencia y la falta de aceptación, y recuerda la lección incompleta de la unión bancaria.",
         "category": "Sociedad y Democracia",
         "icon": "fa-euro-sign"
+    },
+    "142": {
+        "title": "#142 DIGESTOR FORESTAL - Repoblar tras los incendios",
+        "excerpt": "Astilladora y digestor en el propio terreno: astillas mezcladas con producto inocuo y agua para generar sustento de las futuras plantas.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-fire"
+    },
+    "4258": {
+        "title": "#4258 eTRAVEL - Vehículo eléctrico para largos viajes",
+        "excerpt": "Vehículo de techo alto y asientos móviles: motores delanteros de baja velocidad para arrancar y traseros de alta para autopista, recargando en marcha.",
+        "category": "Movilidad",
+        "icon": "fa-route"
     }
 }

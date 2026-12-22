@@ -548,5 +548,25 @@
     "excerpt": "Recomendaciones de normativa de tráfico para la circulación segura de vehículos eléctricos urbanos e hiperligeros.",
     "content": "\n                    <p class=\"mb-3\"><strong>Publicación Nº 4975 (26 de Septiembre de 2026)</strong></p>\n                    <p class=\"mb-3\">Instamos a la Dirección General de Tráfico (DGT) a actualizar sus reglamentos adaptándose a la proliferación de la electromovilidad ligera.</p>\n                    <p class=\"mb-3\">Es necesario clarificar vías de circulación, promover límites de velocidad moderados en áreas residenciales y establecer estándares claros de homologación de baterías seguras.</p>\n                ",
     "icon": "fa-traffic-light"
+  },
+  {
+    "id": "4258",
+    "num": 4258,
+    "date": "28/09/2024",
+    "category": "Movilidad",
+    "title": "#4258 eTRAVEL - Vehículo eléctrico para largos viajes",
+    "excerpt": "Vehículo de techo alto y asientos móviles: motores delanteros de baja velocidad para arrancar y traseros de alta para autopista, recargando en marcha.",
+    "content": "\n                    <p class=\"mb-3\"><strong>Publicación Nº 4258 (28 de Septiembre de 2024)</strong></p>\n                    <p class=\"mb-3\">Recuerda, el pequeño anciano, publicar un vehículo para largos viajes, con asientos movibles mientras se viaja y techo alto para circular.</p>\n                    <p class=\"mb-3\">Idea, el pequeño anciano, motores en las ruedas delanteras de baja velocidad y motores en las ruedas traseras de alta velocidad.</p>\n                    <p class=\"mb-3\">Así, cuando arranca son los motores delanteros los que tiran del coche y a régimen, en autopistas, son los motores traseros de alta velocidad los que lo mueve, mientras las ruedas delanteras, al girar, producen corriente eléctrica para cargar baterías...</p>\n                    <p class=\"mb-3 italic\">\"AMAR, ALEGRÍA, PAZ, BIEN Y PERDÓN.\"</p>\n                ",
+    "icon": "fa-route"
+  },
+  {
+    "id": "142",
+    "num": 142,
+    "date": "04/04/2013",
+    "category": "Sociedad y Democracia",
+    "title": "#142 DIGESTOR FORESTAL - Repoblar tras los incendios",
+    "excerpt": "Astilladora y digestor en el propio terreno: astillas mezcladas con producto inocuo y agua para generar sustento de las futuras plantas.",
+    "content": "\n                    <p class=\"mb-3\"><strong>Publicación Nº 142 (4 de Abril de 2013)</strong></p>\n                    <p class=\"mb-3\">El trabajo de corta forestal presenta un problema que es el aprovechamiento del ramaje y de los restos no maderables.</p>\n                    <p class=\"mb-3\">Para evitarlo se usará en el lugar de trabajo una astilladora y un recipiente digestor.</p>\n                    <p class=\"mb-3\">La astilladora no necesita describir su funcionamiento y utilidad.</p>\n                    <p class=\"mb-3\">El digestor se trata de un vehículo similar a una hormigonera, en el que las astillas se mezclan con producto químico inocuo y agua, mediante rotación, produciendo una sustancia generadora y alimentadora de las futuras plantas.</p>\n                    <p class=\"mb-3\">Este producto en el caso de la repoblación se extenderá en el propio terreno.</p>\n                    <p class=\"mb-3 italic\">\"AMAR, ALEGRÍA, PAZ, BIEN Y PERDÓN.\"</p>\n                ",
+    "icon": "fa-fire"
   }
 ]

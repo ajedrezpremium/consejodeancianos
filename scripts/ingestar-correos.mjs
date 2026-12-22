@@ -52,7 +52,7 @@ function parsearCorreo(texto, fichero) {
     }
     if (actual) pubes.push(actual);
     if (!pubes.length) console.warn(`   aviso: sin publicaciones reconocidas en ${fichero}`);
-    return pubes.filter(p => p.num >= 1000 && /^\d{2}\/\d{2}\/\d{4}$/.test(p.fecha));
+    return pubes.filter(p => p.num >= 1 && /^\d{2}\/\d{2}\/\d{4}$/.test(p.fecha));
 }
 
 function parrafoOContinuacion(actual, linea) {

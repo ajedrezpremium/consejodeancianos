@@ -82,5 +82,107 @@
         "excerpt": "Sigue el Congreso en directo con subtítulos: la Norma de la Vivienda se aprueba por un solo voto de diferencia.",
         "category": "Vivienda",
         "icon": "fa-landmark"
+    },
+    "5024": {
+        "title": "#5024 MOVILIDAD - El Burton Electric y los talleres",
+        "excerpt": "Mantiene la idea de dar trabajo a los talleres existentes: el Burton Electric, chasis de aluminio, batería de 15 kWh y 125 km de autonomía.",
+        "category": "Movilidad",
+        "icon": "fa-car"
+    },
+    "5025": {
+        "title": "#5025 MOVILIDAD - Polaris MRZR D4: defensa y uso cívico",
+        "excerpt": "Considera la defensa del territorio supeditada a la movilidad; propone globos portamisiles para los MRZR D4 y destinar el material a uso civil. (Nº corregido: el correo decía 5024, duplicado con el del 13/11).",
+        "category": "Movilidad",
+        "icon": "fa-truck"
+    },
+    "5026": {
+        "title": "#5026 VERÍN - Vacaciones medievales",
+        "excerpt": "Recupera su idea de recrear la vida medieval junto al parador y el castillo de Verín durante quince días, con oficios de pago para vecinos y visitantes.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-landmark"
+    },
+    "5027": {
+        "title": "#5027 DEFENSA - Galileo frente a las interferencias",
+        "excerpt": "La modernización de la Defensa debe terminar en beneficio social: Galileo y la navegación inercial como respuesta a las interferencias electrónicas.",
+        "category": "Defensa",
+        "icon": "fa-satellite"
+    },
+    "5028": {
+        "title": "#5028 UCRANIA - No probar armas nuevas en la guerra",
+        "excerpt": "Reflexiona sobre Crimea, el cerco de San Petersburgo y la necesidad de negociar: la guerra no debe servir para ensayar nuevo armamento.",
+        "category": "Defensa",
+        "icon": "fa-globe"
+    },
+    "5029": {
+        "title": "#5029 NAVANTIA - Inversión en astilleros",
+        "excerpt": "Apuesta por la producción nacional: 345 millones para el Buque Hidrográfico Oceánico y defensa del Estado como socio mayoritario en industria de Defensa.",
+        "category": "Defensa",
+        "icon": "fa-ship"
+    },
+    "5030": {
+        "title": "#5030 INDUSTRIA - Milicia, construcción y alimentación",
+        "excerpt": "Milicia, industria y construcción deben encabezar la actividad española por encima del turismo; la automoción necesita un cambio hacia «usar y dejar».",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-industry"
+    },
+    "5031": {
+        "title": "#5031 ¿EL BOSQUE? - Seis preguntas sobre la naturaleza",
+        "excerpt": "Pregunta sobre árboles frutales, caducifolios y perennes, y establece una semejanza entre bosque, Nación y Estado: «pretende ser bosque».",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-tree"
+    },
+    "5032": {
+        "title": "#5032 MOVILIDAD - «Usar y dejar» y la automoción",
+        "excerpt": "Confía en el vehículo eléctrico y en el lema «usar y dejar» ante la llegada de fabricantes chinos: Chery, Geely y MG (Ferrol y As Pontes).",
+        "category": "Movilidad",
+        "icon": "fa-plug"
+    },
+    "5033": {
+        "title": "#5033 HUB ESCOLAR - Ordenadores en cadena USB4",
+        "excerpt": "Encuentra la similitud entre su hub escolar y la propuesta de Microsoft de conectar varios PC por USB4 como un único sistema para favorecer reparación y mantenimiento.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-laptop"
+    },
+    "5034": {
+        "title": "#5034 DEFENSA - Los helicópteros Pegasus",
+        "excerpt": "Los Pegasus de la DGT, en tierra por su antigüedad, pueden volver a servir en incendios y protección civil si talleres y administración lo financian.",
+        "category": "Defensa",
+        "icon": "fa-plane"
+    },
+    "5035": {
+        "title": "#5035 DEFENSA EUROPEA - DECODER, IMSD y SPACE",
+        "excerpt": "Tres nuevas estrategias europeas: drones y antidrones, defensa marítima y submarina, y capacidades espaciales. España no debe desentenderse de Europa.",
+        "category": "Defensa",
+        "icon": "fa-shield-halved"
+    },
+    "5036": {
+        "title": "#5036 EMERGENCIA - La bolsa de manutención nº 859",
+        "excerpt": "Recupera su idea de 2015: bolsa con 30 tubos de alimentos resistentes para guerra o catástrofe, con fecha de caducidad y contenido en el precinto.",
+        "category": "Defensa",
+        "icon": "fa-box"
+    },
+    "5037": {
+        "title": "#5037 EMERGENCIA - Vehículos no tripulados (UGV)",
+        "excerpt": "Defensa debe comandar los diseños estratégicos pensando en el uso civil: los UGV de ruedas y cadenas para limpieza de nieve, incendios y rescate.",
+        "category": "Defensa",
+        "icon": "fa-robot"
+    },
+    "5038": {
+        "title": "#5038 ¿GOLPE JUDICIAL? - La justicia y la televisión pública",
+        "excerpt": "Denuncia errores y parcialidad en los órganos superiores de justicia y el intento de manipular la televisión pública con listas de periodistas disidentes.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-gavel"
+    },
+    "5039": {
+        "title": "#5039 DEFENSA - Los reservistas voluntarios",
+        "excerpt": "Involucrar a los jóvenes en la Defensa: 500 plazas de reservistas voluntarios en 2026 y mérito para acceder al empleo público.",
+        "category": "Defensa",
+        "icon": "fa-users"
+    },
+    "5040": {
+        "title": "#5040 EURO DIGITAL - Soberanía sin uso real no es soberanía",
+        "excerpt": "Del cambio de la peseta al euro digital: advierte de los límites de tenencia y la falta de aceptación, y recuerda la lección incompleta de la unión bancaria.",
+        "category": "Sociedad y Democracia",
+        "icon": "fa-euro-sign"
     }
 }

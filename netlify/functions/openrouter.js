@@ -1,5 +1,6 @@
 const fs = require('fs');
 const path = require('path');
+const { callFallback } = require('../lib/free-llm');
 
 // ============ CARGA DEL ARCHIVO DE PUBLICACIONES (con cache) ============
 let postsCache = null;
@@ -209,6 +210,18 @@ const handler = async (event) => {
         } catch (err) {
             console.warn(`Fallo con modelo ${model}: ${err}`);
         }
+    }
+
+    // Cadena de refuerzo gratuita (Groq → Gemini → Cohere → Cloudflare → OVH)
+    try {
+        const fb = await callFallback(messages);
+        return {
+            statusCode: 200,
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ content: fb.text, model: fb.model, provider: fb.provider, postsUrl: relevant.map(p => '#' + p.num) })
+        };
+    } catch (fbErr) {
+        console.warn('Cadena de refuerzo falló:', fbErr);
     }
 
     return {
